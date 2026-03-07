@@ -12,4 +12,4 @@ Hi 👋, I'm Elakiya
 
 💬 Ask me about Python, REST APIs, Docker, and AI basics
 
-📫 Connect with me on LinkedIn: [Elakiya](https://www.linkedin.com/in/elakiyavl2904/)
+📫 Connect with me on LinkedIn: [Elakiyavl2904](https://www.linkedin.com/in/elakiyavl2904/)
