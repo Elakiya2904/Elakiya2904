@@ -1,16 +1,15 @@
-## Hi there 👋
+Hi 👋, I'm Elakiya
 
-<!--
-**Elakiya2904/Elakiya2904** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 I'm a 2nd Year IT Student at Dr.N.G.P. Institute of Technology and an aspiring AI Engineer & Full Stack Developer passionate about building intelligent and scalable applications.
 
-Here are some ideas to get you started:
+🔭 Currently working on projects in AI and backend systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Learning Artificial Intelligence, Cloud Computing, and AWS
+
+💡 Interested in AI Engineering, Machine Learning, Cloud Deployment, and System Design
+
+🛠️ Building projects to apply AI in real-world applications
+
+💬 Ask me about Python, REST APIs, Docker, and AI basics
+
+📫 Connect with me on LinkedIn: [Elakiya](https://www.linkedin.com/in/elakiyavl2904/)
