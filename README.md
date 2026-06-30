@@ -1,6 +1,6 @@
 Hi 👋, I'm Elakiya VL
 
-🎓 I'm a 2nd Year IT Student at Dr.N.G.P. Institute of Technology and an aspiring AI Engineer & Full Stack Developer passionate about building intelligent and scalable applications.
+🎓 I'm a 3rd Year IT Student at Dr.N.G.P. Institute of Technology and an aspiring AI Engineer & Full Stack Developer passionate about building intelligent and scalable applications.
 
 🔭 Currently working on projects in AI and backend systems
 
