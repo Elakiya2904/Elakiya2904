@@ -1,5 +1,5 @@
 # 💫 About Me:
-### 👨‍💻 About Me<br><br>🔭 I'm currently working on **Cloud Computing, AI Engineering, and Scalable Backend Systems**<br><br>👯 I'm looking to collaborate on **AI, Cloud, Open Source, and Developer Tools**<br><br>🌱 I'm currently learning **AWS Solutions Architecture, Linux, DevOps, Networking, and System Design**<br><br>💬 Ask me about **Python, FastAPI, AWS, Docker, Linux, AI, and Machine Learning**<br><br>⚡ Fun fact: **I believe understanding how systems work is just as important as building them.**
+### I'm currently working on **Cloud Computing, AI Engineering, and Scalable Backend Systems**<br><br>👯 I'm looking to collaborate on **AI, Cloud, Open Source, and Developer Tools**<br><br>🌱 I'm currently learning **AWS Solutions Architecture, Linux, DevOps, Networking, and System Design**<br><br>💬 Ask me about **Python, FastAPI, AWS, Docker, Linux, AI, and Machine Learning**<br><br>⚡ Fun fact: **I believe understanding how systems work is just as important as building them.**
 
 
 ## 🌐 Socials:
