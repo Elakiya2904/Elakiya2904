@@ -1,15 +1,24 @@
-Hi 👋, I'm Elakiya VL
+# 💫 About Me:
+### 👨‍💻 About Me<br><br>🔭 I'm currently working on **Cloud Computing, AI Engineering, and Scalable Backend Systems**<br><br>👯 I'm looking to collaborate on **AI, Cloud, Open Source, and Developer Tools**<br><br>🌱 I'm currently learning **AWS Solutions Architecture, Linux, DevOps, Networking, and System Design**<br><br>💬 Ask me about **Python, FastAPI, AWS, Docker, Linux, AI, and Machine Learning**<br><br>⚡ Fun fact: **I believe understanding how systems work is just as important as building them.**
 
-🎓 I'm a 3rd Year IT Student at Dr.N.G.P. Institute of Technology and an aspiring AI Engineer & Full Stack Developer passionate about building intelligent and scalable applications.
 
-🔭 Currently working on projects in AI and backend systems
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/elakiyavl2904) 
 
-🌱 Learning Artificial Intelligence, Cloud Computing, and AWS
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Elakiya2904&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Elakiya2904&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Elakiya2904&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-💡 Interested in AI Engineering, Machine Learning, Cloud Deployment, and System Design
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=Elakiya2904&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-🛠️ Building projects to apply AI in real-world applications
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=Elakiya2904&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
-💬 Ask me about Python, REST APIs, Docker, and AI basics
+---
+[![](https://komarev.com/ghpvc/?username=Elakiya2904&icon=0&color=0)](https://visitcount.itsvg.in)
 
-📫 Connect with me on LinkedIn: [Elakiyavl2904](https://www.linkedin.com/in/elakiyavl2904/)
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
